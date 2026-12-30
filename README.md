@@ -54,11 +54,11 @@ Also on the workbench: Laravel packages ([laravel-filter](https://github.com/cod
 ### Latest releases
 
 <!-- releases:start -->
+- **[sdk](https://github.com/b10cks/sdk)** [@b10cks/mcp-server@0.14.6](https://github.com/b10cks/sdk/releases/tag/%40b10cks/mcp-server%400.14.6), 2026-12-29
 - **[cms](https://github.com/b10cks/cms)** [v2026.12.26-65f62646](https://github.com/b10cks/cms/releases/tag/v2026.12.26-65f62646), 2026-12-26
 - **[compactor](https://github.com/coderscantina/compactor)** [v26.12.11](https://github.com/coderscantina/compactor/releases/tag/v26.12.11), 2026-12-11
 - **[mailroom](https://github.com/coderscantina/mailroom)** [v26.12.11-3c7530c](https://github.com/coderscantina/mailroom/releases/tag/v26.12.11-3c7530c), 2026-12-11
 - **[crumb](https://github.com/coderscantina/crumb)** [v2026.12.2-6c0905a](https://github.com/coderscantina/crumb/releases/tag/v2026.12.2-6c0905a), 2026-12-02
-- **[apexssl](https://github.com/coderscantina/apexssl)** [v26.11.30.2-9c074da](https://github.com/coderscantina/apexssl/releases/tag/v26.11.30.2-9c074da), 2026-11-30
 <!-- releases:end -->
 
 ### What I do
